@@ -457,6 +457,10 @@ const translations = {
     musicPerformance: '與大兒子一同四手聯彈，上台表演',
 
     // 作品集專案內容
+    project50Title: '車上卡拉OK（Android Auto）',
+    project50Description:
+      '🚗 在 Android Auto 車機上唱卡拉 OK：播放畫面的標題即時顯示目前這句歌詞，副標題是下一句，封面印上歌名與歌手。Android Auto 不讓媒體 App 自己畫畫面，所以改走媒體播放器的路：每 200ms 依播放位置用二分搜尋找出目前這句，句子換了才用 replaceMediaItem 更新 metadata，音訊不會重新載入，再由 MediaSession 推給車機。播放畫面上有字幕開關、循環播放，以及 ±0.5 秒的字幕校正鈕（每首歌各自記住）；歌單依資料夾分頁，用 order.txt 排序，另有給小孩的歌單。手機端沒有任何畫面，全部從車機操作。加歌腳本會到 LRCLIB 找同步歌詞，挑長度最接近的那一份。以 Kotlin + media3 開發，LRC 解析、歌詞同步與排序都有單元測試，並用 DHU 模擬器與實機做端對端測試。只供個人側載使用；歌曲與歌詞有版權，不進版控。',
+
     project49Title: '小鳥啾啾 juju LINE 個人助理',
     project49Description:
       '🐦 透過 LINE 互動的個人 agent，引擎採用 Hermes Agent，本體跑在家裡的 Mac 上。定位是「守門員」而非「前鋒」：只接重複、低風險、需要有人盯著的事，一次只加一個任務，跑穩再加下一個。已上線每週 GitHub repo 巡檢與 Mac 低電量提醒，群組裡要被 @ 或開頭叫「小鳥」才會回應。沒有固定網域，靠 Cloudflare 臨時 tunnel 連進來，常駐程式會在網址變動時自動更新 LINE webhook，Mac 睡醒後約 37 秒就能重連。安全上，危險指令一律等本人核准，另有 43 條連核准都放不行的硬性禁止規則，公開 repo 的秘密也只存在本機。',
@@ -1212,6 +1216,10 @@ const translations = {
     musicPerformance: 'Four-hand piano duet performance with eldest son on stage',
 
     // Portfolio Project Content
+    project50Title: 'In-Car Karaoke (Android Auto)',
+    project50Description:
+      '🚗 Karaoke on the Android Auto head unit: the Now Playing title shows the current lyric line in real time, the subtitle shows the next one, and the cover art carries the song title and artist. Android Auto does not let media apps draw their own screens, so it works through the media player instead: every 200 ms a binary search finds the current line from the playback position, and only when the line changes does it call replaceMediaItem to update metadata, so the audio never reloads, and the MediaSession pushes the change to the car. The Now Playing screen has a lyrics toggle, repeat, and ±0.5 s timing buttons remembered per song; playlists come from folders as tabs, ordered by an order.txt, including one for the kids. The phone has no UI at all; everything runs from the car. A helper script finds synced lyrics on LRCLIB and picks the one closest in length. Built with Kotlin and media3, with unit tests for LRC parsing, lyric sync and ordering, plus end-to-end tests on the DHU emulator and a real device. For personal sideloading only; songs and lyrics are copyrighted and never committed.',
+
     project49Title: 'juju LINE Personal Agent',
     project49Description:
       "🐦 A personal agent you talk to through LINE, powered by Hermes Agent and running on a Mac at home. It plays goalkeeper, not striker: it only takes on repetitive, low-risk tasks that need watching, adding one task at a time once the last one runs stably. Live today: a weekly GitHub repo patrol and low-battery alerts for the Mac; in family group chats it answers only when @-mentioned or called by name. With no fixed domain, LINE reaches it through a temporary Cloudflare tunnel, and a resident script updates the LINE webhook whenever the URL changes, reconnecting about 37 seconds after the Mac wakes. Dangerous commands wait for the owner's approval, 43 hard deny rules block what even approval can't unlock, and in this public repo secrets stay local, guarded by a pre-commit hook.",
