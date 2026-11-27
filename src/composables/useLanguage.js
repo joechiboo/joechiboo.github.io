@@ -457,9 +457,9 @@ const translations = {
     musicPerformance: '與大兒子一同四手聯彈，上台表演',
 
     // 作品集專案內容
-    project51Title: 'Lumen Interiors 室內裝修設計網站',
+    project51Title: 'Lumen Interiors 設計師作品集',
     project51Description:
-      '🏠 室內裝修設計網站，名稱取自拉丁文的「光」：好的室內設計從光線開始。目前在籌備階段，規劃的頁面有首頁（品牌意象與精選作品）、依住宅／商空／辦公分類的作品集、服務流程（丈量 → 提案 → 設計 → 施工 → 交屋）、關於我們，以及預約諮詢。以展示作品照片為主，預計做成靜態網站放在 GitHub Pages，照片先壓成 WebP 再上線；預約表單交給外部表單服務，不另架後端。',
+      '🏠 給室內設計師用的作品集網站，名稱取自拉丁文的「光」。定位是設計師的個人履歷，不是媒合平台：讓屋主在見面前就能判斷合不合適。和一般作品集不同的地方是每個案例都公開坪數、屋齡、總預算、工期與施工紀錄，屋主評價由屋主透過專屬連結留下，設計師不能修改。目前是原型：首頁、依風格篩選的案例卡片（點封面開相簿燈箱、左右鍵切換）、服務流程與各階段付款節點、屋主評價、預約丈量表單。完工照為實拍，坪數與預算仍是範例數字。純靜態 HTML／CSS／JS，沒有 build 步驟，GitHub Pages 直接從 main 分支發佈；照片轉成 WebP 並另產縮圖，順便去掉 EXIF，避免 GPS 定位外流。',
 
     project50Title: '車上卡拉OK（Android Auto）',
     project50Description:
@@ -1220,9 +1220,9 @@ const translations = {
     musicPerformance: 'Four-hand piano duet performance with eldest son on stage',
 
     // Portfolio Project Content
-    project51Title: 'Lumen Interiors Interior Design Website',
+    project51Title: 'Lumen Interiors Designer Portfolio',
     project51Description:
-      '🏠 A website for an interior design studio, named after the Latin word for light, since good interior design starts with light. Currently in planning. Planned pages: a home page with brand imagery and featured work, a portfolio sorted into residential, commercial and office spaces, the service process (site survey → proposal → design → construction → handover), an about page, and consultation booking. Built around project photos, it will be a static site on GitHub Pages, with photos converted to WebP before going live; the booking form goes to an external form service instead of a custom backend.',
+      "🏠 A portfolio site for interior designers, named after the Latin word for light. It works like a designer's résumé rather than a matchmaking platform, letting homeowners judge the fit before they ever meet. Unlike a typical portfolio, every project discloses floor area, building age, total budget, duration and construction logs, and reviews are left by homeowners through a private link that the designer cannot edit. Currently a prototype: a home page, project cards filtered by style (click a cover to open a lightbox gallery, arrow keys to browse), the service process with payment milestones, homeowner reviews, and a site-survey booking form. The photos are real finished projects; areas and budgets are still sample figures. Plain static HTML/CSS/JS with no build step, published by GitHub Pages straight from the main branch; photos are converted to WebP with thumbnails and stripped of EXIF so no GPS location leaks.",
 
     project50Title: 'In-Car Karaoke (Android Auto)',
     project50Description:
