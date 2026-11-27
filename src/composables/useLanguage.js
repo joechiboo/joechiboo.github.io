@@ -457,6 +457,10 @@ const translations = {
     musicPerformance: '與大兒子一同四手聯彈，上台表演',
 
     // 作品集專案內容
+    project51Title: 'Lumen Interiors 室內裝修設計網站',
+    project51Description:
+      '🏠 室內裝修設計網站，名稱取自拉丁文的「光」：好的室內設計從光線開始。目前在籌備階段，規劃的頁面有首頁（品牌意象與精選作品）、依住宅／商空／辦公分類的作品集、服務流程（丈量 → 提案 → 設計 → 施工 → 交屋）、關於我們，以及預約諮詢。以展示作品照片為主，預計做成靜態網站放在 GitHub Pages，照片先壓成 WebP 再上線；預約表單交給外部表單服務，不另架後端。',
+
     project50Title: '車上卡拉OK（Android Auto）',
     project50Description:
       '🚗 在 Android Auto 車機上唱卡拉 OK：播放畫面的標題即時顯示目前這句歌詞，副標題是下一句，封面印上歌名與歌手。Android Auto 不讓媒體 App 自己畫畫面，所以改走媒體播放器的路：每 200ms 依播放位置用二分搜尋找出目前這句，句子換了才用 replaceMediaItem 更新 metadata，音訊不會重新載入，再由 MediaSession 推給車機。播放畫面上有字幕開關、循環播放，以及 ±0.5 秒的字幕校正鈕（每首歌各自記住）；歌單依資料夾分頁，用 order.txt 排序，另有給小孩的歌單。手機端沒有任何畫面，全部從車機操作。加歌腳本會到 LRCLIB 找同步歌詞，挑長度最接近的那一份。以 Kotlin + media3 開發，LRC 解析、歌詞同步與排序都有單元測試，並用 DHU 模擬器與實機做端對端測試。只供個人側載使用；歌曲與歌詞有版權，不進版控。',
@@ -1216,6 +1220,10 @@ const translations = {
     musicPerformance: 'Four-hand piano duet performance with eldest son on stage',
 
     // Portfolio Project Content
+    project51Title: 'Lumen Interiors Interior Design Website',
+    project51Description:
+      '🏠 A website for an interior design studio, named after the Latin word for light, since good interior design starts with light. Currently in planning. Planned pages: a home page with brand imagery and featured work, a portfolio sorted into residential, commercial and office spaces, the service process (site survey → proposal → design → construction → handover), an about page, and consultation booking. Built around project photos, it will be a static site on GitHub Pages, with photos converted to WebP before going live; the booking form goes to an external form service instead of a custom backend.',
+
     project50Title: 'In-Car Karaoke (Android Auto)',
     project50Description:
       '🚗 Karaoke on the Android Auto head unit: the Now Playing title shows the current lyric line in real time, the subtitle shows the next one, and the cover art carries the song title and artist. Android Auto does not let media apps draw their own screens, so it works through the media player instead: every 200 ms a binary search finds the current line from the playback position, and only when the line changes does it call replaceMediaItem to update metadata, so the audio never reloads, and the MediaSession pushes the change to the car. The Now Playing screen has a lyrics toggle, repeat, and ±0.5 s timing buttons remembered per song; playlists come from folders as tabs, ordered by an order.txt, including one for the kids. The phone has no UI at all; everything runs from the car. A helper script finds synced lyrics on LRCLIB and picks the one closest in length. Built with Kotlin and media3, with unit tests for LRC parsing, lyric sync and ordering, plus end-to-end tests on the DHU emulator and a real device. For personal sideloading only; songs and lyrics are copyrighted and never committed.',

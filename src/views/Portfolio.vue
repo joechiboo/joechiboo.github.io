@@ -424,6 +424,17 @@ const sortedProjects = computed(() =>
 // 想暫時下架某個作品時，在該筆加上 hidden: true 即可（不刪資料，之後移除該旗標就會重新顯示）
 const projects = ref([
   {
+    id: 51,
+    titleKey: 'project51Title',
+    descriptionKey: 'project51Description',
+    technologies: ['Vue 3', 'Vite', 'Tailwind CSS', 'GitHub Pages'],
+    demo: null,
+    github: 'https://github.com/joechiboo/lumen-interiors',
+    category: 'web',
+    year: '2026',
+    createdAt: '2026-11-27T00:00:00Z',
+  },
+  {
     id: 50,
     titleKey: 'project50Title',
     descriptionKey: 'project50Description',
