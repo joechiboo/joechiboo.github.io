@@ -457,6 +457,10 @@ const translations = {
     musicPerformance: '與大兒子一同四手聯彈，上台表演',
 
     // 作品集專案內容
+    project53Title: '羽球教練 Badminton Coach',
+    project53Description:
+      '🏸 給國小小朋友的羽球入門教程，用動畫把抽象的規則和動作變得看得懂。第一課教發球，分七步：認識場地、單打雙打的差別、看分數決定站哪一邊、拍球暖身、反手發球的分解動作與慢動作、推薦的弧度和落點，最後是調整力量與角度的發球遊戲。球的飛行以重力加空氣阻力計算，動畫、推薦落點與遊戲評分共用同一套模型，太小力會掛網、太大力會出界，評語會說明差在哪裡。課程順序參考 BWF Shuttle Time 學校教案與新北市國小羽球教材，雙打發球順序以 BWF 手冊的範例做自動測試。以 Vue 3 + Vite 開發，人物與場地都是程式畫的 SVG，不需帳號也沒有後端。後續七課已公布在課程表，準備中。',
+
     project52Title: '象棋教練 Xiangqi Coach',
     project52Description:
       '♟️ 跟電腦下象棋，下完它會告訴你習慣怎麼下、最常在哪裡虧、先改哪一件事最有感。三種難度對弈，你走的每一步都會跟引擎認為最好的一步比較，算出虧了幾分，並歸類成送子、漏吃、漏殺、漏看對方殺著或緩著；走出明顯失誤時會先攔下來問要不要收回。累積三盤後，依「平均每盤虧多少分」排出建議，附上根據與練法；每盤都能覆盤，直接跳到下一個失誤。引擎沒有用機器學習，以 JavaScript 從零寫成：子力與位置評分，加上 alpha-beta 搜尋、寧靜搜尋與置換表，跑在 Web Worker 裡不卡畫面；走法規則用 perft 比對公認數字驗證。以 Vue 3 + Vite 開發，不需帳號也沒有後端，紀錄只存在瀏覽器，可裝到手機主畫面離線下棋。',
@@ -1224,6 +1228,10 @@ const translations = {
     musicPerformance: 'Four-hand piano duet performance with eldest son on stage',
 
     // Portfolio Project Content
+    project53Title: 'Badminton Coach',
+    project53Description:
+      "🏸 A beginner badminton course for elementary school kids that uses animation to make rules and movements easy to see. Lesson one teaches the serve in seven steps: the court, singles versus doubles, which side to stand on for each score, a keep-it-up warm-up, the backhand serve broken down with slow motion, recommended arcs and landing spots, and a serving game with adjustable power and angle. Shuttle flight is computed from gravity and air drag, and the same model drives the animations, the recommended targets and the game's scoring, so a weak serve hits the net, a strong one lands out, and the feedback explains why. The lesson order draws on the BWF Shuttle Time school lesson plans and New Taipei City's elementary badminton material, and the doubles serving order is tested against the example in the BWF manual. Built with Vue 3 and Vite, with players and court drawn in SVG by code, and no account or backend. Seven more lessons are listed in the course outline and still in preparation.",
+
     project52Title: 'Xiangqi Coach',
     project52Description:
       "♟️ Play Chinese chess against the computer, then learn how you tend to play, where you lose the most, and which habit to fix first. Across three difficulty levels, every move you make is compared with the engine's best move, scored by how much it gave away, and labelled as a hung piece, missed capture, missed mate, overlooked threat of mate, or slow move; clear mistakes are stopped first so you can take them back. After three games it ranks its advice by average points lost per game, with evidence and practice tips, and every game can be replayed, jumping straight to the next mistake. The engine uses no machine learning and is written from scratch in JavaScript: material and positional scoring plus alpha-beta search, quiescence search and a transposition table, running in a Web Worker so the board stays responsive, with move rules verified against published perft numbers. Built with Vue 3 and Vite, it needs no account or backend, keeps records only in the browser, and installs to a phone's home screen for offline play.",

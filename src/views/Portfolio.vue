@@ -424,6 +424,17 @@ const sortedProjects = computed(() =>
 // 想暫時下架某個作品時，在該筆加上 hidden: true 即可（不刪資料，之後移除該旗標就會重新顯示）
 const projects = ref([
   {
+    id: 53,
+    titleKey: 'project53Title',
+    descriptionKey: 'project53Description',
+    technologies: ['Vue 3', 'Vite', 'JavaScript', 'SVG Animation', 'Physics Simulation', 'Vitest', 'GitHub Pages'],
+    demo: 'https://joechiboo.github.io/badminton-coach/',
+    github: 'https://github.com/joechiboo/badminton-coach',
+    category: 'family',
+    year: '2026',
+    createdAt: '2026-12-18T00:00:00Z',
+  },
+  {
     id: 52,
     titleKey: 'project52Title',
     descriptionKey: 'project52Description',
