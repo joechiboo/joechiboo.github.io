@@ -424,6 +424,17 @@ const sortedProjects = computed(() =>
 // 想暫時下架某個作品時，在該筆加上 hidden: true 即可（不刪資料，之後移除該旗標就會重新顯示）
 const projects = ref([
   {
+    id: 52,
+    titleKey: 'project52Title',
+    descriptionKey: 'project52Description',
+    technologies: ['Vue 3', 'Vite', 'JavaScript', 'Web Worker', 'Alpha-Beta Search', 'PWA', 'Vitest', 'GitHub Pages'],
+    demo: 'https://joechiboo.github.io/xiangqi-coach/',
+    github: 'https://github.com/joechiboo/xiangqi-coach',
+    category: 'fun',
+    year: '2026',
+    createdAt: '2026-12-16T00:00:00Z',
+  },
+  {
     id: 51,
     titleKey: 'project51Title',
     descriptionKey: 'project51Description',

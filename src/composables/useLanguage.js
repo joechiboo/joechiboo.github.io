@@ -457,6 +457,10 @@ const translations = {
     musicPerformance: '與大兒子一同四手聯彈，上台表演',
 
     // 作品集專案內容
+    project52Title: '象棋教練 Xiangqi Coach',
+    project52Description:
+      '♟️ 跟電腦下象棋，下完它會告訴你習慣怎麼下、最常在哪裡虧、先改哪一件事最有感。三種難度對弈，你走的每一步都會跟引擎認為最好的一步比較，算出虧了幾分，並歸類成送子、漏吃、漏殺、漏看對方殺著或緩著；走出明顯失誤時會先攔下來問要不要收回。累積三盤後，依「平均每盤虧多少分」排出建議，附上根據與練法；每盤都能覆盤，直接跳到下一個失誤。引擎沒有用機器學習，以 JavaScript 從零寫成：子力與位置評分，加上 alpha-beta 搜尋、寧靜搜尋與置換表，跑在 Web Worker 裡不卡畫面；走法規則用 perft 比對公認數字驗證。以 Vue 3 + Vite 開發，不需帳號也沒有後端，紀錄只存在瀏覽器，可裝到手機主畫面離線下棋。',
+
     project51Title: 'Lumen Interiors 設計師作品集',
     project51Description:
       '🏠 給室內設計師用的作品集網站，名稱取自拉丁文的「光」。定位是設計師的個人履歷，不是媒合平台：讓屋主在見面前就能判斷合不合適。和一般作品集不同的地方是每個案例都公開坪數、屋齡、總預算、工期與施工紀錄，屋主評價由屋主透過專屬連結留下，設計師不能修改。目前是原型：首頁、依風格篩選的案例卡片（點封面開相簿燈箱、左右鍵切換）、服務流程與各階段付款節點、屋主評價、預約丈量表單。完工照為實拍，坪數與預算仍是範例數字。純靜態 HTML／CSS／JS，沒有 build 步驟，GitHub Pages 直接從 main 分支發佈；照片轉成 WebP 並另產縮圖，順便去掉 EXIF，避免 GPS 定位外流。',
@@ -1220,6 +1224,10 @@ const translations = {
     musicPerformance: 'Four-hand piano duet performance with eldest son on stage',
 
     // Portfolio Project Content
+    project52Title: 'Xiangqi Coach',
+    project52Description:
+      "♟️ Play Chinese chess against the computer, then learn how you tend to play, where you lose the most, and which habit to fix first. Across three difficulty levels, every move you make is compared with the engine's best move, scored by how much it gave away, and labelled as a hung piece, missed capture, missed mate, overlooked threat of mate, or slow move; clear mistakes are stopped first so you can take them back. After three games it ranks its advice by average points lost per game, with evidence and practice tips, and every game can be replayed, jumping straight to the next mistake. The engine uses no machine learning and is written from scratch in JavaScript: material and positional scoring plus alpha-beta search, quiescence search and a transposition table, running in a Web Worker so the board stays responsive, with move rules verified against published perft numbers. Built with Vue 3 and Vite, it needs no account or backend, keeps records only in the browser, and installs to a phone's home screen for offline play.",
+
     project51Title: 'Lumen Interiors Designer Portfolio',
     project51Description:
       "🏠 A portfolio site for interior designers, named after the Latin word for light. It works like a designer's résumé rather than a matchmaking platform, letting homeowners judge the fit before they ever meet. Unlike a typical portfolio, every project discloses floor area, building age, total budget, duration and construction logs, and reviews are left by homeowners through a private link that the designer cannot edit. Currently a prototype: a home page, project cards filtered by style (click a cover to open a lightbox gallery, arrow keys to browse), the service process with payment milestones, homeowner reviews, and a site-survey booking form. The photos are real finished projects; areas and budgets are still sample figures. Plain static HTML/CSS/JS with no build step, published by GitHub Pages straight from the main branch; photos are converted to WebP with thumbnails and stripped of EXIF so no GPS location leaks.",
